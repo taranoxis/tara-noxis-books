@@ -1,0 +1,27 @@
+/* NOXIS Books · copper and antique gold starlight */
+:root{--background:#09080c;--text:#f4e9dc;--muted:#d0c3b9;--accent:#e8bc83}
+html{min-height:100%;background:#09080c}
+body{background:transparent;isolation:isolate}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(112deg,rgba(8,7,11,.88) 7%,rgba(12,9,13,.44) 54%,rgba(7,7,12,.87) 100%),url('../assets/books-nebula.webp') center/cover no-repeat}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 86% 9%,#b77f3a1a,transparent 50%),radial-gradient(ellipse at 8% 82%,#b1683820,transparent 48%)}
+.site-header{border:0;background:transparent;padding-block:1.75rem .4rem}
+.shell{width:min(74rem,calc(100% - 4.5rem))}
+.site-header nav>a,.store-link,.book-reader summary{background:none;border:0;border-radius:0;box-shadow:none;padding:.25rem 0;text-decoration:none}
+.site-header nav>a:hover,.store-link:hover,.book-reader summary:hover{background:none;color:#fff4d8;text-shadow:0 0 14px #edbd8c70}
+.store-links{gap:1.8rem}
+h1{font-size:clamp(2rem,4vw,3rem);font-weight:400;letter-spacing:.065em;margin:2.1rem 0 2.4rem;color:#f5e1c5;text-shadow:0 0 22px #d2954a35}
+.catalogue{gap:3.75rem 3.75rem;align-items:start;padding-bottom:5rem}
+.catalogue article,.catalogue .text-book{padding:0;background:none;border:0;border-radius:0;box-shadow:none}
+.book{grid-template-columns:minmax(0, .8fr) minmax(0,1.2fr);gap:clamp(1.2rem,2.1vw,2rem);align-items:start}
+.cover{filter:drop-shadow(0 10px 24px #000b);max-width:15rem;justify-self:start}
+.book .author{font-size:.875rem;letter-spacing:.035em;margin-bottom:.65rem}
+.book h2{font-size:clamp(1.5rem,2.35vw,2.18rem);line-height:1.15;overflow-wrap:normal;hyphens:auto;text-shadow:0 2px 6px #0009}
+#genesis-im-schleudergang-title{font-size:clamp(1.4rem,2.15vw,2rem)}
+.subtitle{font-size:1.12rem;margin:.75rem 0 1rem;color:#f0d7b8}
+.blurb{font-size:.98rem;line-height:1.65;text-shadow:0 1px 5px #000b}
+.catalogue article>.book-reader{margin:0 0 0 calc(40% + .55rem);padding-top:.7rem}
+.catalogue article:has(>.book-reader[open])>.book-reader{margin:0;padding:0}
+.book-reader summary{color:#e8bc83;list-style-position:outside}
+.excerpt{max-height:min(34rem,65vh);background:none;line-height:1.75}
+@media(max-width:64rem){.shell{width:min(48rem,calc(100% - 2.2rem))}.catalogue{gap:3rem}.book{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.cover{margin-inline:0}.excerpt{max-height:none;overflow:visible}.catalogue article{overflow-wrap:normal}.site-header{padding-top:1rem}}
+@media(max-width:36rem){.shell{width:calc(100% - 2rem)}.book{grid-template-columns:minmax(0,1fr);gap:1.15rem}.cover{max-width:min(65vw,14rem);margin-inline:auto;justify-self:center}.book h2,#genesis-im-schleudergang-title{font-size:1.85rem}.catalogue article>.book-reader{margin-left:0}.book-reader summary{width:fit-content}.store-links{gap:1rem}.catalogue{gap:3.5rem}h1{margin:1rem 0 1.8rem}}
